@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Promocional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Saldo disponível</h1>
+    <p id="saldo">R$ 0,00</p>
+
+    <button onclick="ganhar()">Realizar tarefa</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
